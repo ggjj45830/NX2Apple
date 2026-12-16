@@ -14,6 +14,7 @@
 [![Issues](https://img.shields.io/github/issues/LNPANDY/NX2Apple)](https://github.com/LNPANDY/NX2Apple/issues)
 [![License](https://img.shields.io/github/license/LNPANDY/NX2Apple)](LICENSE)
 [![Spel](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FLNPANDY%2FNX2Apple%2Fmain%2F.github%2Fbadges%2Fgames.json)](https://lnpandy.github.io/NX2Apple/)
+[![10K-milstolpe](https://img.shields.io/badge/%E2%98%85_10K_Stars-Milstolpe_%26_Kort-f5c451?style=flat)](https://lnpandy.github.io/NX2Apple/10k/)
 
 [![中文](https://img.shields.io/badge/🇨🇳_中文-available-green)](README.zh-CN.md)
 [![English](https://img.shields.io/badge/🇺🇸_English-available-green)](README.md)
@@ -22,7 +23,16 @@
 [![Français](https://img.shields.io/badge/🇫🇷_Français-available-green)](README.fr.md)
 [![Italiano](https://img.shields.io/badge/🇮🇹_Italiano-available-green)](README.it.md)
 
+🎉 **10 000+ stjärnor och 300 000+ nedladdningar** · Utforska **[10K-milstolpen och 3D-bidragsnebulosan](https://lnpandy.github.io/NX2Apple/10k/)** och skapa ditt minneskort
+
 <img src="frontend/screenshots/hero-features-en.png" width="100%" alt="NX2Apple: Switch-spel på iPhone och Mac">
+
+<details>
+<summary>🎬 Se 26-sekundersfilmen om 10K-milstolpen (60 fps)</summary>
+
+https://github.com/user-attachments/assets/2b431fe0-94ed-4692-81a7-f4023a65a3b0
+
+</details>
 
 #### 🆕 Senaste nyheterna
 
@@ -30,7 +40,7 @@
 - **Zero-JIT iOS-fusk, minnesskanner i spelet och virtuellt Amiibo-bibliotek**: Hämta publika fusk online på Mac, Windows och iOS med ARM64-säkerhetskontroll, snabb ~10-sekunders `--cheat-dir`-bakning och en minnesskanner i iOS-spelet (`u8` till `f32`). Inbyggda virtuella Amiibo-hanterare på Mac och Windows skapar och synkar 540-byte NTAG215 `.bin`-kort för skanning med ett tryck i spelet.
 - **Flera användarkonton, molnsparfiler och 3DS-liknande aktivitetslogg**: Växla mellan spelare (`DM_USER`) på Mac och iOS med molnsynkning per användare (`save_user<N>.dmsync`), smart import/export för JKSV och Checkpoint samt speltidskalender på Mac, iOS och iPadOS.
 - **Bildgenerering, LAN-spel, HDR-skärmdumpar och slank delad skal-app**: Lägger till 30-till-60 MetalFX-bildgenerering (`DM_FRAMEGEN`), LDN-nätverk (`DM_NETWORK`), GPU BC-till-ASTC-omkodning, `portrait-full` (förbi Dynamic Island) och `Stretch`, HDR-skärmdumpar till Bilder, snabböverföring av `DmGame.framework` med lokal `.p12`-signering, anpassat Bundle ID vid export och **10 gränssnittsspråk**.
-- **Komprimerade byggfrön, köredigering och 621 spelprofiler (49 Switch 2)**: Zstd-komprimerade `build-seeds` sparar cirka 90 % lagring samtidigt som DLC bevaras, med redigering av byggkön på Mac, `BuildQueue` och upp till 2 GiB emulerad Oodle-heap på Windows samt **621 spelprofiler**, varav **49 Switch 2-spel** (utan `prod.keys`).
+- **Komprimerade byggfrön, köredigering och 645 spelprofiler (51 Switch 2)**: Zstd-komprimerade `build-seeds` sparar cirka 90 % lagring samtidigt som DLC bevaras, med redigering av byggkön på Mac, `BuildQueue` och upp till 2 GiB emulerad Oodle-heap på Windows samt **645 spelprofiler**, varav **51 Switch 2-spel** (utan `prod.keys`).
 
 Alla versioner finns i [ändringsloggen](CHANGELOG.md).
 
@@ -122,12 +132,12 @@ dina egna spel.
 **På Mac** visas ett färdigt spel i biblioteket med sin key art. **Spela** startar det.
 **Startalternativ** (per spel, behålls vid ombyggen) styr bildfrekvens, konsolläge (dockad eller handhållen),
 renderskala och uppskalning, spelspråk, kontroller med mera. Vad varje alternativ gör står i
-[docs/settings.md](https://github.com/seedds/nxnative/blob/c12cbc9a421155489d4e291312c5ea704729af15/docs/settings.md). En handkontroll styr launchern lika väl som spelen.
+[docs/settings.md](https://github.com/seedds/nxnative/blob/4a226034aec17df6577aa6a1b7dd2e41eddb97aa/docs/settings.md). En handkontroll styr launchern lika väl som spelen.
 
 **På iPhone** visar appen samma inställningar innan spelet startar. Tryck på **Spela**. Pekkontrollerna
 finns i en 2D- och en 3D-layout (tryck på knappen överst i mitten), och en ansluten handkontroll (Xbox,
 PlayStation, Switch Pro, MFi) ersätter dem.
-[docs/playing.md](https://github.com/seedds/nxnative/blob/c12cbc9a421155489d4e291312c5ea704729af15/docs/playing.md) tar upp touch, vibration och rörelse. Korta hack första gången en scen visas är
+[docs/playing.md](https://github.com/seedds/nxnative/blob/4a226034aec17df6577aa6a1b7dd2e41eddb97aa/docs/playing.md) tar upp touch, vibration och rörelse. Korta hack första gången en scen visas är
 normala: Appen kompilerar grafiken för den en gång och kommer ihåg den. Spelets data (`romfs.img`) kan ligga
 på en extern enhet som appen Filer väljer.
 
@@ -159,7 +169,7 @@ Bifoga aldrig nycklar, spelfiler eller något som extraherats ur ett spel.
 
 ## Spel
 
-621 spel har en profil. Flera rapporteras som spelbara på en iPhone uppströms, och de flesta har en
+645 spel har en profil. Flera rapporteras som spelbara på en iPhone uppströms, och de flesta har en
 profil som ännu inte har prövats på en telefon. Några av dem:
 
 | Spel | Var det körs | Status |
@@ -187,7 +197,7 @@ Fire Emblem Fortune's Weave har verifierats i 60 fps på iPhone. Hela listan fin
 ## Begränsningar
 
 - **Bara spelen med en profil.** En titel utanför listan kräver eget bring-up-arbete. Börja med
-  [docs/agents](https://github.com/seedds/nxnative/blob/c12cbc9a421155489d4e291312c5ea704729af15/docs/agents/README.md), uppströmsprojektets guide för en annan Switch-titel.
+  [docs/agents](https://github.com/seedds/nxnative/blob/4a226034aec17df6577aa6a1b7dd2e41eddb97aa/docs/agents/README.md), uppströmsprojektets guide för en annan Switch-titel.
 - **Stora spel slår i en minnesgräns på iPhone.** Utan behörigheten Increased Memory Limit ger iOS appen
   cirka 3,4 GB, vilket inte räcker för Tears of the Kingdom. Appen begär den, och AltStore Classic 2.2+,
   Impactor och Xcode med ett Personal Team behåller den. SideStore med ett gratis Apple-ID behöver en
@@ -210,7 +220,7 @@ Fire Emblem Fortune's Weave har verifierats i 60 fps på iPhone. Hela listan fin
   [patches/README.md](patches/README.md) förklarar det, och `python3 tools/engine.py status` listar vad som
   bärs. Ett dagligt jobb flyttar fästpunkten och öppnar en pull request, eller ett ärende som namnger patchen
   som inte längre passar. Länkarna till motorns dokument i den här README:n pekar på nxnative vid den fastlåsta committen.
-- **Ett annat Switch-spel:** [docs/agents](https://github.com/seedds/nxnative/blob/c12cbc9a421155489d4e291312c5ea704729af15/docs/agents/README.md) (extrahering, binärgenomgång, bring-up).
+- **Ett annat Switch-spel:** [docs/agents](https://github.com/seedds/nxnative/blob/4a226034aec17df6577aa6a1b7dd2e41eddb97aa/docs/agents/README.md) (extrahering, binärgenomgång, bring-up).
 - **Versionshistorik:** [CHANGELOG.md](CHANGELOG.md).
 
 ## Tack
@@ -238,7 +248,7 @@ Allt motorarbete är andras. Det här förrådet lägger launchern och patchkön
 - **[SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross)**: SPIR-V till Metal Shading Language.
 - **yuzu**, **deko3d**, **libvpx**, **stb_vorbis**, **libdeflate**: uppströmsprojektets tackslista säger vad var och en bidrar med.
 
-`dm/third_party` innehåller andra projekt med deras licenser ([lista](https://github.com/seedds/nxnative/blob/c12cbc9a421155489d4e291312c5ea704729af15/dm/third_party/README.md)).
+`dm/third_party` innehåller andra projekt med deras licenser ([lista](https://github.com/seedds/nxnative/blob/4a226034aec17df6577aa6a1b7dd2e41eddb97aa/dm/third_party/README.md)).
 
 ## Juridik
 

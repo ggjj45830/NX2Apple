@@ -16,6 +16,7 @@ Follows [README.md](README.md) as of v1.5.4
 [![Issues](https://img.shields.io/github/issues/LNPANDY/NX2Apple)](https://github.com/LNPANDY/NX2Apple/issues)
 [![License](https://img.shields.io/github/license/LNPANDY/NX2Apple)](LICENSE)
 [![Giochi](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FLNPANDY%2FNX2Apple%2Fmain%2F.github%2Fbadges%2Fgames.json)](https://lnpandy.github.io/NX2Apple/)
+[![Traguardo 10K](https://img.shields.io/badge/%E2%98%85_10K_Stars-Traguardo_%26_Card-f5c451?style=flat)](https://lnpandy.github.io/NX2Apple/10k/)
 
 [![中文](https://img.shields.io/badge/🇨🇳_中文-available-green)](README.zh-CN.md)
 [![English](https://img.shields.io/badge/🇺🇸_English-available-green)](README.md)
@@ -24,7 +25,16 @@ Follows [README.md](README.md) as of v1.5.4
 [![Français](https://img.shields.io/badge/🇫🇷_Français-available-green)](README.fr.md)
 [![Italiano](https://img.shields.io/badge/🇮🇹_Italiano-current-blue)](README.it.md)
 
+🎉 **10.000+ stelle e 300.000+ download desktop** · Esplora il **[traguardo 10K e la nebulosa 3D dei collaboratori](https://lnpandy.github.io/NX2Apple/10k/)** e crea la tua card ricordo
+
 <img src="frontend/screenshots/hero-features-en.png" width="100%" alt="NX2Apple — Giochi Switch su iPhone e Mac">
+
+<details>
+<summary>🎬 Guarda il video del traguardo 10K (26 s, 60 fps)</summary>
+
+https://github.com/user-attachments/assets/2b431fe0-94ed-4692-81a7-f4023a65a3b0
+
+</details>
 
 #### 🆕 Ultime novità in evidenza
 
@@ -32,7 +42,7 @@ Follows [README.md](README.md) as of v1.5.4
 - **Cheat iOS zero-JIT, scanner di memoria in gioco e libreria Amiibo virtuale**: scarica cheat pubblici online su Mac, Windows e iOS con controllo di sicurezza ARM64, baking rapido `--cheat-dir` in circa 10 secondi e scanner di memoria in gioco su iOS (`u8` fino a `f32`). I gestori Amiibo virtuali su Mac e Windows generano e sincronizzano schede NTAG215 `.bin` da 540 byte per la scansione rapida in gioco.
 - **Account multi-utente, salvataggi cloud e Diario attività in stile 3DS**: cambia profilo giocatore (`DM_USER`) su Mac e iOS con sincronizzazione cloud per utente (`save_user<N>.dmsync`), importazione ed esportazione JKSV/Checkpoint e calendari del tempo di gioco su Mac, iOS e iPadOS.
 - **Frame generation, gioco in LAN, screenshot HDR e app condivisa leggera**: aggiunge frame generation ottica MetalFX da 30 a 60 fps (`DM_FRAMEGEN`), rete locale LDN (`DM_NETWORK`), transcodifica GPU da BC ad ASTC, modalità immagine `portrait-full` (oltre la Dynamic Island) e `Stretch`, screenshot HDR su Foto in iOS, caricamento a caldo di `DmGame.framework` con firma `.p12` su dispositivo, Bundle ID personalizzato per la shell condivisa e **10 lingue**.
-- **Seed compressi in zstd, modifica coda sul posto e 621 profili di gioco (49 Switch 2)**: i `build-seeds` compressi in zstd riducono lo spazio di circa il 90 % preservando i DLC, affiancati dalla modifica sul posto della coda su Mac, dalla `BuildQueue` Windows con heap Oodle emulato fino a 2 GiB e da **621 profili di gioco**, inclusi **49 titoli Switch 2** (senza `prod.keys`).
+- **Seed compressi in zstd, modifica coda sul posto e 645 profili di gioco (51 Switch 2)**: i `build-seeds` compressi in zstd riducono lo spazio di circa il 90 % preservando i DLC, affiancati dalla modifica sul posto della coda su Mac, dalla `BuildQueue` Windows con heap Oodle emulato fino a 2 GiB e da **645 profili di gioco**, inclusi **51 titoli Switch 2** (senza `prod.keys`).
 
 Ogni versione è elencata nel [changelog](CHANGELOG.it.md).
 
@@ -137,11 +147,11 @@ per i tuoi giochi.
 **Sul Mac**, un gioco completato compare nella libreria con la sua copertina. **Gioca** lo avvia.
 Le **Opzioni di avvio** (specifiche per ogni gioco e mantenute anche dopo nuove compilazioni) regolano il frame rate, la modalità console (TV o
 portatile), la scala di rendering e l'upscaling, la lingua del gioco, i controlli e altro ancora. La spiegazione dettagliata di ogni opzione si trova in
-[docs/settings.md](https://github.com/seedds/nxnative/blob/c12cbc9a421155489d4e291312c5ea704729af15/docs/settings.md). Un controller può comandare sia il launcher sia i giochi.
+[docs/settings.md](https://github.com/seedds/nxnative/blob/4a226034aec17df6577aa6a1b7dd2e41eddb97aa/docs/settings.md). Un controller può comandare sia il launcher sia i giochi.
 
 **Sull'iPhone**, l'app mostra le stesse impostazioni prima dell'avvio del gioco: tocca **Gioca**. I controlli touch
 sono disponibili in un layout 2D e uno 3D (tocca il pulsante in alto al centro per cambiare) e vengono sostituiti automaticamente quando colleghi un controller
-(Xbox, PlayStation, Switch Pro, MFi). [docs/playing.md](https://github.com/seedds/nxnative/blob/c12cbc9a421155489d4e291312c5ea704729af15/docs/playing.md) illustra i controlli touch,
+(Xbox, PlayStation, Switch Pro, MFi). [docs/playing.md](https://github.com/seedds/nxnative/blob/4a226034aec17df6577aa6a1b7dd2e41eddb97aa/docs/playing.md) illustra i controlli touch,
 la vibrazione e i sensori di movimento. Brevi incertezze la prima volta che compare una nuova scena sono normali: l'app compila
 la grafica per quella scena una sola volta e poi la memorizza. I dati del gioco (`romfs.img`) possono risiedere anche su un'unità esterna
 selezionata tramite l'app File.
@@ -178,7 +188,7 @@ qualsiasi elemento estratto da un gioco.
 
 ## Giochi
 
-621 giochi dispongono di un profilo. Diversi sono segnalati come giocabili su iPhone nel progetto upstream e la maggior
+645 giochi dispongono di un profilo. Diversi sono segnalati come giocabili su iPhone nel progetto upstream e la maggior
 parte ha un profilo che non è ancora stato provato su un telefono. Eccone alcuni:
 
 | Gioco | Dove gira | Stato |
@@ -206,7 +216,7 @@ Weave è stato verificato a 60 fps su iPhone. L'elenco completo è in [GAMES.it.
 ## Limitazioni
 
 - **Solo i giochi dotati di un profilo.** Un titolo non presente nell'elenco richiede un lavoro di adattamento dedicato, e il
-  punto di partenza è [docs/agents](https://github.com/seedds/nxnative/blob/c12cbc9a421155489d4e291312c5ea704729af15/docs/agents/README.md), la guida upstream per aggiungere il supporto a un altro titolo Switch.
+  punto di partenza è [docs/agents](https://github.com/seedds/nxnative/blob/4a226034aec17df6577aa6a1b7dd2e41eddb97aa/docs/agents/README.md), la guida upstream per aggiungere il supporto a un altro titolo Switch.
 - **I giochi di grandi dimensioni su iPhone incontrano un limite di memoria.** Senza l'entitlement Increased Memory Limit, iOS
   mette a disposizione dell'app circa 3,4 GB, che non bastano per Tears of the Kingdom. L'app lo richiede automaticamente e
   AltStore Classic 2.2+, Impactor e Xcode con un Personal Team lo mantengono. SideStore con un ID Apple gratuito
@@ -230,7 +240,7 @@ Weave è stato verificato a 60 fps su iPhone. L'elenco completo è in [GAMES.it.
   [patches/README.md](patches/README.md) ne spiega il funzionamento e `python3 tools/engine.py status` elenca le patch attualmente
   applicate. Un'operazione automatica giornaliera aggiorna il commit di riferimento e apre una pull request, oppure apre una issue indicando la patch che non
   si applica più correttamente. I collegamenti ai documenti dell'engine presenti in questo README puntano a nxnative al commit fissato.
-- **Aggiungere un altro gioco Switch:** [docs/agents](https://github.com/seedds/nxnative/blob/c12cbc9a421155489d4e291312c5ea704729af15/docs/agents/README.md) (estrazione, analisi dei binari, bring-up).
+- **Aggiungere un altro gioco Switch:** [docs/agents](https://github.com/seedds/nxnative/blob/4a226034aec17df6577aa6a1b7dd2e41eddb97aa/docs/agents/README.md) (estrazione, analisi dei binari, bring-up).
 - **Cronologia delle versioni:** [CHANGELOG.it.md](CHANGELOG.it.md).
 
 ## Riconoscimenti
@@ -262,7 +272,7 @@ Tutto il lavoro sull'engine sottostante è opera di altri sviluppatori. Questo r
 - **yuzu**, **deko3d**, **libvpx**, **stb_vorbis**, **libdeflate** — consulta l'elenco dei ringraziamenti upstream
   per scoprire il contributo di ciascun progetto.
 
-La cartella `dm/third_party` include altri progetti con le rispettive licenze ([elenco](https://github.com/seedds/nxnative/blob/c12cbc9a421155489d4e291312c5ea704729af15/dm/third_party/README.md)).
+La cartella `dm/third_party` include altri progetti con le rispettive licenze ([elenco](https://github.com/seedds/nxnative/blob/4a226034aec17df6577aa6a1b7dd2e41eddb97aa/dm/third_party/README.md)).
 
 ## Note legali
 
